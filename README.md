@@ -6,6 +6,8 @@ A native Windows PDF reader with a small toolbar and one document per window.
 It reads PDFs, scrolls and zooms, jumps to pages, and selects and copies existing
 text. Documents stay read-only.
 
+**[Download Diet PDF for Windows](https://diet-pdf.gokhan-dogru.chatgpt.site)**
+
 ## Install and open
 
 Download **DietPdf-Setup.exe** from the [latest GitHub release](https://github.com/gokhandogru/diet-pdf/releases/latest)
