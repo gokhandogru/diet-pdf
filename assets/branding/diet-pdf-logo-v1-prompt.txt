@@ -1,0 +1,8 @@
+Generated with the built-in image_gen tool.
+Transparent background: true
+
+Final generation prompt:
+Use case: logo-brand.
+Create one polished minimalist logo for "Diet PDF", a very small, lightweight Windows app that only reads PDF documents. The name is a gentle joke about software with no excess features.
+Design: a strong, simple document-page silhouette/outline with one small, clean semicircular bite taken from its right edge, expressing a PDF with the extra weight removed. Keep it unmistakably a paper document, with a restrained folded-corner detail if needed. No apple shape. The mark should remain legible at small app-icon sizes; use confident medium-weight clean geometry, generous interior negative space, and very few elements. Pair the symbol with the exact wordmark "Diet PDF" in beautifully spaced, contemporary geometric sans-serif type, regular or medium weight. A balanced compact horizontal logo lockup, with the mark and wordmark optically aligned. Monochrome near-black. Friendly and quietly witty, sophisticated and exceptionally spare.
+Output: the finished logo alone on a genuinely transparent background, generous but reasonable clear space around it, crisp flat vector-like edges at high resolution. No slogan, no extra words, no presentation board, no mockup, no gradients, no shadows, no textures, no decorations, no 3D. Exact text: Diet PDF.
